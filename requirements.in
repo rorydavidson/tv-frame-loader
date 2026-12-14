@@ -1,0 +1,7 @@
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+aiofiles>=23.2.1
+Pillow>=12.3.0
+aiohttp>=3.14.4
+python-multipart>=0.0.31
+samsungtvws @ git+https://github.com/NickWaterton/samsung-tv-ws-api.git@591b39409c87e8e0df61d7a115da16c85fec6fdd

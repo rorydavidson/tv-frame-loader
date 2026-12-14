@@ -18,6 +18,10 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
+Dependencies are declared in `requirements.in` and pinned in `requirements.txt`.
+To change one, edit `requirements.in` and re-lock with
+`uv pip compile requirements.in -o requirements.txt --python-version 3.12`.
+
 ## Run
 
 ```bash
